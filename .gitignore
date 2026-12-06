@@ -8,7 +8,6 @@ out/
 .parcel-cache
 .next
 .nuxt
-.nvmrc
 *.tsbuildinfo
 .pnpm-debug.log*
 yarn-debug.log*
@@ -29,6 +28,12 @@ coverage/
 cypress/videos/
 cypress/screenshots/
 
+# Playwright
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
 # Robot Framework
 results/
 report.html
@@ -38,7 +43,6 @@ xunit.xml
 
 # k6
 reports/
-# results/ (already covered)
 
 # Python
 __pycache__/
@@ -63,7 +67,7 @@ venv.bak/
 !.env.example
 
 # GitHub customizations
-.github/
+# Keep .github workflows and templates versioned.
 
 # Codex project guidance and skills
 /AGENTS.md
@@ -73,7 +77,7 @@ venv.bak/
 # OS and editor files
 .DS_Store
 Thumbs.db
-.vscode/
+.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -91,9 +95,3 @@ Thumbs.db
 # Logs
 *.log
 logs/
-
-# Playwright
-/playwright-report/
-/blob-report/
-/playwright/.cache/
-/playwright/.auth/
